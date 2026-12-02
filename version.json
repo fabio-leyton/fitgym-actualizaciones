@@ -1,16 +1,16 @@
 {
   "fitgym": {
-    "version": "1.10.0",
-    "build": 59,
+    "version": "1.10.1",
+    "build": 60,
     "minBuild": 0,
-    "notes": "Aviso fuerte en el gym con sonidos para elegir, vuelta al ejercicio que saltaste y aviso de calentar.",
+    "notes": "Repeticiones reales al terminar la serie, el cambio de peso pasa a las series siguientes y avisos más cortos.",
     "sizeMb": 35,
-    "apk": "https://github.com/fabio-leyton/fitgym-actualizaciones/releases/download/v1.10.0/FitGym-1.10.0.apk",
+    "apk": "https://github.com/fabio-leyton/fitgym-actualizaciones/releases/download/v1.10.1/FitGym-1.10.1.apk",
     "highlights": [
-      "Aviso fuerte en el gym: el fin del descanso suena con el volumen de alarma y vibra más largo",
-      "Elige el sonido en Ajustes → Entrenamiento: campana, marimba, campana de boxeo o rock",
-      "Si saltaste un ejercicio porque la máquina estaba ocupada, la app te lleva a él antes de estirar",
-      "Si vas a empezar sin calentar, la app te pregunta una vez"
+      "Al tocar \"Terminar serie\" puedes poner las repeticiones que hiciste de verdad",
+      "Si cambias el peso de una serie, las que siguen con el mismo peso se cambian solas",
+      "El sonido de rock es más corto",
+      "Al empezar el otro lado solo vibra, sin sonido"
     ]
   },
   "fitgym_gimnasio": {
