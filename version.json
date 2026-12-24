@@ -1,14 +1,14 @@
 {
   "fitgym": {
-    "version": "1.11.0",
-    "build": 61,
+    "version": "1.11.1",
+    "build": 62,
     "minBuild": 0,
-    "notes": "La barra se suma sola a los discos, un sonido para cada parte del entrenamiento y pregunta antes de estirar.",
+    "notes": "La barra se suma sola a los discos y tus pesos anteriores no cambian solos.",
     "sizeMb": 35,
-    "apk": "https://github.com/fabio-leyton/fitgym-actualizaciones/releases/download/v1.11.0/FitGym-1.11.0.apk",
+    "apk": "https://github.com/fabio-leyton/fitgym-actualizaciones/releases/download/v1.11.1/FitGym-1.11.1.apk",
     "highlights": [
       "Pon cuánto pesa la barra: en las series escribes solo los discos y la app la suma",
-      "Si ya anotabas la barra incluida, apaga \"Corregir lo ya anotado\" al poner su peso",
+      "Tus pesos anteriores no cambian solos: \"Corregir lo ya anotado\" viene apagado la primera vez",
       "Un sonido de aviso para cada parte del entrenamiento, y uno nuevo: Cuenco",
       "Antes de estirar te pregunta si te quedan ejercicios pendientes"
     ]
