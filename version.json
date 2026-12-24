@@ -1,16 +1,16 @@
 {
   "fitgym": {
-    "version": "1.10.1",
-    "build": 60,
+    "version": "1.11.0",
+    "build": 61,
     "minBuild": 0,
-    "notes": "Repeticiones reales al terminar la serie, el cambio de peso pasa a las series siguientes y avisos más cortos.",
+    "notes": "La barra se suma sola a los discos, un sonido para cada parte del entrenamiento y pregunta antes de estirar.",
     "sizeMb": 35,
-    "apk": "https://github.com/fabio-leyton/fitgym-actualizaciones/releases/download/v1.10.1/FitGym-1.10.1.apk",
+    "apk": "https://github.com/fabio-leyton/fitgym-actualizaciones/releases/download/v1.11.0/FitGym-1.11.0.apk",
     "highlights": [
-      "Al tocar \"Terminar serie\" puedes poner las repeticiones que hiciste de verdad",
-      "Si cambias el peso de una serie, las que siguen con el mismo peso se cambian solas",
-      "El sonido de rock es más corto",
-      "Al empezar el otro lado solo vibra, sin sonido"
+      "Pon cuánto pesa la barra: en las series escribes solo los discos y la app la suma",
+      "Si ya anotabas la barra incluida, apaga \"Corregir lo ya anotado\" al poner su peso",
+      "Un sonido de aviso para cada parte del entrenamiento, y uno nuevo: Cuenco",
+      "Antes de estirar te pregunta si te quedan ejercicios pendientes"
     ]
   },
   "fitgym_gimnasio": {
